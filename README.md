@@ -4,9 +4,9 @@
 
 We measure AI search visibility under [method v1.1, dated 8 September 2026](https://broadcastwell.com/methodology).
 
-The **$990 AI Visibility Diagnostic is currently paused**. The method below describes its measurement scope, not an offer of immediate availability. The **$490 Category Audit** uses ten buyer questions across five engines with three scheduled runs: 150 planned answers. See [current scope and availability](https://broadcastwell.com/category-audit) before ordering.
+The Category Audit uses ten buyer questions across five engines with three scheduled runs: 150 planned answers. [Compare plans](https://broadcastwell.com/pricing)
 
-The AI Visibility Diagnostic uses 35 agreed buyer questions across five engines, with three scheduled runs per question and engine pair. That produces 525 scheduled observed answers. Up to two additional runs resolve disagreement on a pair. We retain and label adaptive answers separately; they do not inflate scheduled headline rates.
+The diagnostic method uses 35 agreed buyer questions across five engines, with three scheduled runs per question and engine pair. That produces 525 scheduled observed answers. Up to two additional runs resolve disagreement on a pair. We retain and label adaptive answers separately; they do not inflate scheduled headline rates.
 
 The question set has 10 core category questions, 10 buyer-role questions, 10 use-case and problem questions, and five evaluation and pricing questions. Discovery questions contain no client or competitor name. Wording is frozen between comparable measurements.
 
