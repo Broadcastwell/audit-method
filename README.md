@@ -18,7 +18,7 @@ The five engine products are ChatGPT, Claude, Perplexity, Google AI Overviews an
 
 The earlier ten-question client text in this repository described historical practice and was incorrectly labelled v1.1. It is superseded by the current method linked above. Previous text remains in Git history. Comparisons stay within the agreed method version and question set.
 
-Published research has its own dated methods and limitations. [State of GEO](https://github.com/Broadcastwell/state-of-geo-2026) is separate from client measurement. [The free check](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26) asks AI engines three questions your buyers ask. It is separate from a full baseline.
+Published research has its own dated methods and limitations. [State of GEO](https://github.com/Broadcastwell/state-of-geo-2026) is separate from client measurement. [The free check](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26) asks AI engines three questions your buyers might ask, and you can change each one. It is separate from a full baseline.
 
 The September 2026 [Absence Index](https://index.broadcastwell.com) publishes 286 vendor-category records across 14 categories and five engines. These are observed answers on stated dates, not a ranking. Reading a published record does not run a new measurement. [The Absence Report](https://broadcastwell.substack.com/s/the-absence-report) is its monthly newsletter.
 
